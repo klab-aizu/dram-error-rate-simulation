@@ -13,7 +13,7 @@ source /home/share/cad_sh/vsim.sh
 
 ### 3. Clone this repository
 ```
-git clone 
+git clone https://github.com/klab-aizu/dram-error-rate-simulation.git
 ```
 
 ### 4. Run a simulation for single cell

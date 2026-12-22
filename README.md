@@ -29,7 +29,7 @@ dram.sh simulates:
 - Account for leakage and other modeled variations
 
 Example result for 0.95 V norminal voltage:
-![image](img/DRAM Storage Capacitor Voltage vs. Simulation Time (VDD nominal = 0.95 V).png)
+![image](img/single_sim.png)
 
 ### 5. Run a MonteCarlo simulation (0.801-1.30 V norminal voltage, step 10mv, 1000 trieal each)
 Run simulation:  
